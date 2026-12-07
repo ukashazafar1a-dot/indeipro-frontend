@@ -1,17 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* Matched from live indiepro.com screenshots */
-  --bg: #d6d1c6;
-  --bg-soft: #cdc8bb;
-  --navy: #0d1b2e;
+  /* Sampled from live indiepro.com screenshots */
+  --bg: #f2ece0;
+  --bg-soft: #ebe4d6;
+  --navy: #0d1a2b;
   --navy-mid: #1a2b44;
-  --gold: #a68e66;
-  --gold-light: #b59c74;
-  --text: #0d1b2e;
-  /* Live About body copy is softer gray-blue, not near-black */
-  --muted: #5f6670;
-  --body: #5f6670;
+  --gold: #b59763;
+  --gold-light: #c4a873;
+  --text: #0d1a2b;
+  --muted: #2c2c2c;
+  --body: #2c2c2c;
   --white: #ffffff;
   --form-navy: #0d1b2a;
   --background: var(--bg);
