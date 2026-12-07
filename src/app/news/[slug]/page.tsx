@@ -37,7 +37,7 @@ async function NewsArticle({ slug }: { slug: string }) {
         />
       ) : null}
 
-      <div className="mx-auto max-w-3xl px-5 py-16 md:px-8">
+      <div className="mx-auto max-w-3xl px-3 py-16 md:px-4">
         <h1 className="font-display text-4xl font-bold text-navy md:text-5xl">
           {post.title}
         </h1>

@@ -60,7 +60,7 @@ export function PortalGate() {
 
   if (state === "unlocked") {
     return (
-      <div className="mx-auto max-w-4xl px-5 py-12 md:px-8">
+      <div className="mx-auto max-w-4xl px-3 py-12 md:px-4">
         <IntakeForm onLogout={logout} />
       </div>
     );
@@ -68,7 +68,7 @@ export function PortalGate() {
 
   // Locked — exact UI match to live site
   return (
-    <section className="mx-auto flex max-w-3xl flex-col items-center justify-center px-5 py-24 text-center">
+    <section className="mx-auto flex max-w-3xl flex-col items-center justify-center px-3 py-24 text-center md:px-4">
       <h1 className="font-display text-3xl font-bold leading-snug text-navy md:text-4xl">
         This content is password protected.
         <br />

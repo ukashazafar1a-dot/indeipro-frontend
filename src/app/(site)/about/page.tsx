@@ -23,17 +23,17 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* THE FOUNDERS */}
-      <section className="mx-auto max-w-[1120px] px-8 pb-24 md:px-16 md:pb-28 lg:px-20">
+      {/* THE FOUNDERS — two equal columns, aligned with header edges */}
+      <section className="w-full px-6 pb-24 md:px-10 md:pb-28">
         <SectionLabel align="left">The founders</SectionLabel>
 
-        <div className="grid gap-12 md:grid-cols-2 md:gap-x-[4.5rem] lg:gap-x-20">
+        <div className="grid grid-cols-1 items-start gap-y-14 md:grid-cols-2 md:gap-x-12 lg:gap-x-16">
           {founders.map((person) => (
             <article key={person.name} className="min-w-0 text-left">
-              <h2 className="font-display text-[1.7rem] font-bold tracking-[0.04em] text-navy uppercase md:text-[1.95rem]">
+              <h2 className="font-display text-[1.55rem] leading-none font-bold tracking-[0.02em] text-navy uppercase md:text-[1.85rem] lg:text-[2rem]">
                 {person.name}
               </h2>
-              <p className="mt-7 text-[15.5px] leading-[1.85] text-body md:mt-8 md:text-[16.5px] md:leading-[1.9]">
+              <p className="mt-6 text-[15.5px] leading-[1.85] text-body md:mt-7 md:text-[16.5px] md:leading-[1.9]">
                 {person.bio}
               </p>
             </article>

@@ -20,7 +20,7 @@ async function NewsGrid() {
   const posts = await getPosts();
 
   return (
-    <section className="mx-auto grid max-w-6xl gap-x-8 gap-y-12 px-5 py-14 md:grid-cols-2 md:px-8">
+    <section className="grid w-full gap-x-10 gap-y-12 px-6 py-14 md:grid-cols-2 md:px-10">
       {posts.length === 0 ? (
         <p className="text-muted md:col-span-2">No news posts yet.</p>
       ) : (
@@ -52,7 +52,7 @@ async function NewsGrid() {
 function NewsHero() {
   return (
     <div
-      className="relative flex min-h-[320px] flex-col items-center justify-center px-5 py-16 md:min-h-[400px]"
+      className="relative flex min-h-[320px] flex-col items-center justify-center px-3 py-16 md:min-h-[400px] md:px-4"
       style={{
         backgroundImage: `url(${images.newsHero})`,
         backgroundSize: "cover",
@@ -77,7 +77,7 @@ export default function NewsPage() {
       <NewsHero />
       <Suspense
         fallback={
-          <p className="px-5 py-16 text-center text-sm text-muted">
+          <p className="px-3 py-16 text-center text-sm text-muted md:px-4">
             Loading news…
           </p>
         }

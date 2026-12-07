@@ -6,7 +6,7 @@ export const metadata = { title: "Contact" };
 export default function ContactPage() {
   return (
     <section
-      className="relative flex min-h-[78vh] items-center justify-center px-5 py-20"
+      className="relative flex min-h-[78vh] items-center justify-center px-3 py-20 md:px-4"
       style={{
         backgroundImage: `url(${images.contactHero})`,
         backgroundSize: "cover",

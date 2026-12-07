@@ -1,6 +1,6 @@
 export default function HomePage() {
   return (
-    <section className="flex min-h-[calc(100vh-5.5rem)] flex-col items-center justify-center px-5 pb-24 pt-10 text-center md:px-10">
+    <section className="flex min-h-[calc(100vh-5.5rem)] flex-col items-center justify-center px-6 pb-24 pt-10 text-center md:px-10">
       <p className="mb-5 flex items-center gap-3 text-[12px] font-medium tracking-[0.28em] text-gold uppercase md:mb-7">
         <span className="inline-block h-px w-8 bg-gold" aria-hidden />
         Player-first representation
