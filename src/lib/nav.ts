@@ -1,10 +1,16 @@
-export const mainNav = [
+export type NavItem = {
+  href: string;
+  label: string;
+  pill?: boolean;
+};
+
+export const mainNav: NavItem[] = [
   { href: "/", label: "HOME" },
   { href: "/about", label: "ABOUT" },
   { href: "/player-portal", label: "PLAYER PORTAL" },
   { href: "/news", label: "NEWS" },
   { href: "/contact", label: "CONTACT", pill: true },
-] as const;
+];
 
 export const footerNav = [
   { href: "/about", label: "ABOUT" },
