@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { getApiUrl, type NewsPost } from "@/lib/api";
 import { images } from "@/lib/content";
 
+export const instant = false;
+
 async function getPost(slug: string) {
   try {
     const res = await fetch(`${getApiUrl()}/api/news/${slug}`, {

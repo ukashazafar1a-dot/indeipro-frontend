@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Oswald, Source_Sans_3 } from "next/font/google";
 import { SiteChrome } from "@/components/SiteChrome";
 import "./globals.css";
@@ -32,7 +33,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${display.variable} ${body.variable} h-full`}>
       <body className="flex min-h-full flex-col antialiased">
-        <SiteChrome>{children}</SiteChrome>
+        <Suspense fallback={<main className="flex-1">{children}</main>}>
+          <SiteChrome>{children}</SiteChrome>
+        </Suspense>
       </body>
     </html>
   );
