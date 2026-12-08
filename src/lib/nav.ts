@@ -27,7 +27,16 @@ export const secondaryNav = [
 ] as const;
 
 export const socialLinks = [
-  { href: "https://facebook.com", label: "Facebook" },
-  { href: "https://instagram.com", label: "Instagram" },
-  { href: "https://x.com", label: "X" },
+  {
+    href: "https://www.facebook.com/people/Indie-Pro-Agency/61560854123518/",
+    label: "Facebook",
+  },
+  {
+    href: "https://www.instagram.com/indieproagency/",
+    label: "Instagram",
+  },
+  {
+    href: "https://x.com/IndieProAgency",
+    label: "X",
+  },
 ] as const;
