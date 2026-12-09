@@ -27,15 +27,15 @@ function SocialIcon({ label }: { label: string }) {
 export function Footer() {
   return (
     <footer className="mt-auto bg-navy text-white">
-      <div className="flex w-full flex-col gap-10 px-6 py-14 md:flex-row md:items-start md:justify-between md:px-10">
+      <div className="flex w-full flex-col gap-10 px-4 py-12 sm:px-6 sm:py-14 md:flex-row md:items-start md:justify-between md:px-10">
         <div className="space-y-6">
           <Logo variant="footer" />
-          <nav className="flex flex-wrap gap-x-7 gap-y-2" aria-label="Footer">
+          <nav className="flex flex-wrap gap-x-5 gap-y-3 sm:gap-x-7" aria-label="Footer">
             {footerNav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-[14px] font-semibold tracking-[0.16em] text-white/85 transition-opacity hover:opacity-70 md:text-[15px]"
+                className="text-[13px] font-semibold tracking-[0.16em] text-white/85 transition-opacity hover:opacity-70 sm:text-[14px] md:text-[15px]"
               >
                 {item.label}
               </Link>
@@ -60,20 +60,20 @@ export function Footer() {
           </div>
           <Link
             href="/contact"
-            className="inline-flex items-center justify-center rounded-sm bg-gold px-7 py-3.5 text-[13px] font-bold tracking-[0.16em] text-navy transition-opacity hover:opacity-90 md:text-[14px]"
+            className="inline-flex w-full items-center justify-center rounded-sm bg-gold px-7 py-3.5 text-[13px] font-bold tracking-[0.16em] text-navy transition-opacity hover:opacity-90 sm:w-auto md:text-[14px]"
           >
             GET IN TOUCH
           </Link>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap gap-x-5 gap-y-2 sm:gap-x-6">
             <Link
               href="/privacy-policy"
-              className="text-[12px] tracking-[0.14em] text-white/70 hover:text-white md:text-[13px]"
+              className="text-[11px] tracking-[0.14em] text-white/70 hover:text-white sm:text-[12px] md:text-[13px]"
             >
               PRIVACY POLICY
             </Link>
             <Link
               href="/terms-and-conditions"
-              className="text-[12px] tracking-[0.14em] text-white/70 hover:text-white md:text-[13px]"
+              className="text-[11px] tracking-[0.14em] text-white/70 hover:text-white sm:text-[12px] md:text-[13px]"
             >
               TERMS &amp; CONDITIONS
             </Link>

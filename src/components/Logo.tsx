@@ -15,7 +15,7 @@ export function Logo({ variant = "header", className = "" }: LogoProps) {
   return (
     <Link
       href="/"
-      className={`inline-flex items-center gap-2 font-display text-[1.65rem] font-bold tracking-[0.04em] uppercase md:text-[1.95rem] ${className}`}
+      className={`inline-flex items-center gap-1.5 font-display text-[1.35rem] font-bold tracking-[0.04em] uppercase sm:gap-2 sm:text-[1.65rem] md:text-[1.95rem] ${className}`}
       aria-label="Indie Pro home"
     >
       <span className={indieClass}>INDIE</span>

@@ -37,13 +37,13 @@ export function ContactForm() {
 
   return (
     <div className="w-full max-w-md">
-      <h1 className="mb-8 text-center font-display text-5xl font-bold text-gold md:text-6xl">
+      <h1 className="mb-6 text-center font-display text-[2.5rem] leading-none font-bold text-gold sm:mb-8 sm:text-5xl md:text-6xl">
         Go Indie Pro.
       </h1>
 
       <form
         onSubmit={onSubmit}
-        className="w-full rounded-sm bg-navy/85 p-8 shadow-2xl backdrop-blur-sm"
+        className="w-full rounded-sm bg-navy/85 p-5 shadow-2xl backdrop-blur-sm sm:p-8"
       >
         <label className="mb-4 block text-xs tracking-wide text-white">
           Name

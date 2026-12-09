@@ -12,7 +12,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-navy/10 bg-bg">
-      <div className="flex w-full items-center justify-between gap-8 px-6 py-6 md:px-10 md:py-7">
+      <div className="flex w-full items-center justify-between gap-4 px-4 py-4 sm:px-6 sm:py-6 md:px-10 md:py-7">
         <Logo />
 
         <nav className="hidden items-center gap-8 lg:flex xl:gap-10" aria-label="Main">
@@ -56,7 +56,7 @@ export function Header() {
 
         <button
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded border border-navy/30 lg:hidden"
+          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded border border-navy/30 lg:hidden"
           aria-expanded={open}
           aria-label="Toggle menu"
           onClick={() => setOpen((v) => !v)}
@@ -72,7 +72,7 @@ export function Header() {
 
       {open ? (
         <nav
-          className="flex flex-col gap-3 border-t border-navy/10 px-6 py-4 md:px-10 lg:hidden"
+          className="flex flex-col gap-1 border-t border-navy/10 px-4 py-3 sm:px-6 md:px-10 lg:hidden"
           aria-label="Mobile"
         >
           {mainNav.map((item) => {
@@ -80,11 +80,27 @@ export function Header() {
               item.href === "/"
                 ? pathname === "/"
                 : pathname.startsWith(item.href);
+            if (item.pill) {
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`mt-1 rounded-full border px-4 py-3 text-center text-sm font-semibold tracking-widest ${
+                    active
+                      ? "border-gold text-gold"
+                      : "border-navy text-navy"
+                  }`}
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              );
+            }
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-sm font-semibold tracking-widest ${
+                className={`rounded px-2 py-3 text-sm font-semibold tracking-widest ${
                   active ? "text-gold" : "text-navy"
                 }`}
                 onClick={() => setOpen(false)}

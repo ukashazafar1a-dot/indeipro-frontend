@@ -32,7 +32,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} h-full`}>
-      <body className="flex min-h-full flex-col antialiased">
+      <body className="flex min-h-full flex-col overflow-x-clip antialiased">
         <Suspense fallback={<main className="flex-1">{children}</main>}>
           <SiteChrome>{children}</SiteChrome>
         </Suspense>
