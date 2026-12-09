@@ -10,7 +10,7 @@ export function SectionLabel({
   className = "",
 }: SectionLabelProps) {
   const label = (
-    <p className="font-display text-[12px] font-medium tracking-[0.3em] text-gold uppercase md:text-[13px]">
+    <p className="font-display text-[14px] font-medium tracking-[0.3em] text-gold uppercase md:text-[15px]">
       {children}
     </p>
   );

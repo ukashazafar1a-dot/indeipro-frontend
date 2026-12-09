@@ -7,14 +7,14 @@ export default function AboutPage() {
   return (
     <>
       {/* OUR APPROACH — layout sampled against live indiepro.com/about */}
-      <section className="mx-auto max-w-[980px] px-6 pb-[4.5rem] pt-16 text-center md:px-10 md:pb-24 md:pt-20">
+      <section className="mx-auto max-w-[1100px] px-6 pb-[4.5rem] pt-16 text-center md:px-10 md:pb-24 md:pt-20">
         <SectionLabel>Our approach</SectionLabel>
 
-        <h1 className="mx-auto max-w-[820px] font-display text-[2.6rem] leading-[1.1] font-bold text-navy md:text-[3.5rem] lg:text-[4rem]">
+        <h1 className="mx-auto max-w-[1100px] font-display text-[2.15rem] leading-[1.15] font-bold text-navy sm:text-[2.5rem] md:text-[3.1rem] md:whitespace-nowrap lg:text-[3.4rem]">
           We elevate athletes beyond the game.
         </h1>
 
-        <div className="mx-auto mt-9 max-w-[520px] space-y-5 text-[16px] leading-[1.75] text-body md:mt-11 md:text-[17px] md:leading-[1.8]">
+        <div className="mx-auto mt-9 max-w-[560px] space-y-5 text-[18px] leading-[1.8] text-body md:mt-11 md:text-[19px] md:leading-[1.85]">
           <p>
             Indie Pro represents a small number of athletes. On the field, off
             the field, and beyond the game itself.
