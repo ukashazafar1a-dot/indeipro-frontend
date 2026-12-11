@@ -15,22 +15,21 @@ export function Header() {
       <div className="flex w-full items-center justify-between gap-4 px-4 py-4 sm:px-6 sm:py-6 md:px-10 md:py-7">
         <Logo />
 
-        <nav className="hidden items-center gap-8 lg:flex xl:gap-10" aria-label="Main">
+        <nav className="hidden items-center gap-1 lg:flex xl:gap-2" aria-label="Main">
           {mainNav.map((item) => {
             const active =
               item.href === "/"
                 ? pathname === "/"
                 : pathname.startsWith(item.href);
 
+            // Live: Oswald 400 / 14px / ls 1.4px; active gold; inactive black; CONTACT gold pill
             if (item.pill) {
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`rounded-full border px-6 py-2 text-[14px] font-semibold tracking-[0.14em] transition-colors ${
-                    active
-                      ? "border-gold text-gold"
-                      : "border-navy text-navy hover:border-gold hover:text-gold"
+                  className={`rounded-full border border-gold px-[19px] py-[5px] font-display text-[14px] font-normal tracking-[1.4px] uppercase transition-colors ${
+                    active ? "text-gold" : "text-black hover:text-gold"
                   }`}
                 >
                   {item.label}
@@ -42,10 +41,8 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`text-[14px] font-semibold tracking-[0.14em] transition-colors ${
-                  active
-                    ? "text-gold"
-                    : "text-navy hover:text-gold"
+                className={`px-[19px] py-[13px] font-display text-[14px] font-normal tracking-[1.4px] uppercase transition-colors ${
+                  active ? "text-gold" : "text-black hover:text-gold"
                 }`}
               >
                 {item.label}
@@ -56,16 +53,16 @@ export function Header() {
 
         <button
           type="button"
-          className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded border border-navy/30 lg:hidden"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center lg:hidden"
           aria-expanded={open}
           aria-label="Toggle menu"
           onClick={() => setOpen((v) => !v)}
         >
           <span className="sr-only">Menu</span>
-          <div className="flex w-5 flex-col gap-1.5">
-            <span className="block h-0.5 w-full bg-navy" />
-            <span className="block h-0.5 w-full bg-navy" />
-            <span className="block h-0.5 w-full bg-navy" />
+          <div className="flex w-6 flex-col gap-[5px]">
+            <span className="block h-[2px] w-full bg-black" />
+            <span className="block h-[2px] w-full bg-black" />
+            <span className="block h-[2px] w-full bg-black" />
           </div>
         </button>
       </div>
@@ -85,10 +82,8 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`mt-1 rounded-full border px-4 py-3 text-center text-sm font-semibold tracking-widest ${
-                    active
-                      ? "border-gold text-gold"
-                      : "border-navy text-navy"
+                  className={`mt-1 rounded-full border border-gold px-4 py-3 text-center font-display text-[18px] font-normal tracking-[2.3px] uppercase ${
+                    active ? "text-gold" : "text-black"
                   }`}
                   onClick={() => setOpen(false)}
                 >
@@ -100,8 +95,8 @@ export function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded px-2 py-3 text-sm font-semibold tracking-widest ${
-                  active ? "text-gold" : "text-navy"
+                className={`rounded px-2 py-3 font-display text-[18px] font-normal tracking-[2.3px] uppercase ${
+                  active ? "text-gold" : "text-black"
                 }`}
                 onClick={() => setOpen(false)}
               >

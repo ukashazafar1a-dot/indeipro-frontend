@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  /* Sampled from live indiepro.com screenshots */
+  /* Computed from live indiepro.com (Cursor browser CDP) */
   --bg: #f2ece0;
   --bg-soft: #ebe4d6;
-  --navy: #0d1a2b;
+  --navy: #0e192d;
   --navy-mid: #1a2b44;
-  --gold: #b59763;
+  --gold: #b29963;
   --gold-light: #c4a873;
-  --text: #0d1a2b;
+  --text: #0e192d;
   --muted: #2c2c2c;
-  --body: #2c2c2c;
+  --body: #182c52;
   --white: #ffffff;
   --form-navy: #0d1b2a;
   --background: var(--bg);

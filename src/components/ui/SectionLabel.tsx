@@ -9,25 +9,34 @@ export function SectionLabel({
   align = "center",
   className = "",
 }: SectionLabelProps) {
+  // Live about labels: Oswald 500, ~29–30px, letter-spacing 2.6px, single gold rule on the left
   const label = (
-    <p className="font-display text-[14px] font-medium tracking-[0.3em] text-gold uppercase md:text-[15px]">
+    <p className="font-display text-[29px] font-medium leading-none tracking-[2.6px] text-gold uppercase md:text-[30px]">
       {children}
     </p>
   );
 
-  // Live site always uses a single gold rule to the LEFT of the label
+  const rule = (
+    <span
+      className="h-[1.6px] w-[50px] shrink-0 bg-gold md:w-[60px]"
+      aria-hidden
+    />
+  );
+
   if (align === "left") {
     return (
       <div className={`mb-9 flex items-center gap-[14px] ${className}`}>
-        <span className="h-px w-8 shrink-0 bg-gold" aria-hidden />
+        {rule}
         {label}
       </div>
     );
   }
 
   return (
-    <div className={`mb-8 flex items-center justify-center gap-[14px] ${className}`}>
-      <span className="h-px w-8 shrink-0 bg-gold" aria-hidden />
+    <div
+      className={`mb-8 flex items-center justify-center gap-[14px] ${className}`}
+    >
+      {rule}
       {label}
     </div>
   );

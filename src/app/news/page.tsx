@@ -20,30 +20,39 @@ async function NewsGrid() {
   const posts = await getPosts();
 
   return (
-    <section className="grid w-full gap-x-10 gap-y-12 px-6 py-14 md:grid-cols-2 md:px-10">
+    // Live: 2-col grid ~606px cards, columnGap 33px, rowGap 37px, side inset ~90px
+    <section className="mx-auto grid w-full max-w-[1244px] grid-cols-1 gap-x-[33px] gap-y-[37px] px-5 py-14 sm:px-8 md:grid-cols-2 md:px-0 md:py-16">
       {posts.length === 0 ? (
-        <p className="text-muted md:col-span-2">No news posts yet.</p>
+        <p className="text-[#182c52] md:col-span-2">No news posts yet.</p>
       ) : (
-        posts.map((post) => (
-          <article key={post.id} className="group">
-            <Link href={`/news/${post.slug}`} className="block">
-              <div className="relative mb-5 aspect-[16/10] overflow-hidden bg-navy-mid">
-                <div
-                  className="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
-                  style={{
-                    backgroundImage: `url(${post.coverImageUrl || images.facility2})`,
-                  }}
-                />
-              </div>
-              <h2 className="font-display text-2xl font-bold text-navy transition-colors group-hover:text-gold md:text-[1.75rem]">
-                {post.title}
-              </h2>
-              {post.excerpt ? (
-                <p className="mt-2 text-sm text-muted">{post.excerpt}</p>
-              ) : null}
-            </Link>
-          </article>
-        ))
+        posts.map((post) => {
+          const src = post.coverImageUrl || images.facility2;
+          return (
+            <article key={post.id} className="group min-w-0">
+              <Link href={`/news/${post.slug}`} className="block">
+                {/* Live uses natural image aspect (16:9 or ~3:2), full card width */}
+                <div className="relative mb-5 w-full overflow-hidden bg-navy-mid">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={src}
+                    alt=""
+                    className="block h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                  />
+                </div>
+                {/* Live: Oswald 600 / 27px / #182C52 / lh 35.1 / mb 9px */}
+                <h2 className="mb-[9px] font-display text-[27px] leading-[35.1px] font-semibold text-[#182c52] transition-colors group-hover:text-gold">
+                  {post.title}
+                </h2>
+                {post.excerpt ? (
+                  // Live: Helvetica 400 / 15px / #182C52 / lh 22.5px
+                  <p className="font-[Helvetica,Arial,sans-serif] text-[15px] leading-[22.5px] font-normal text-[#182c52]">
+                    {post.excerpt}
+                  </p>
+                ) : null}
+              </Link>
+            </article>
+          );
+        })
       )}
     </section>
   );
@@ -60,7 +69,8 @@ function NewsHero() {
       }}
     >
       <div className="absolute inset-0 bg-black/45" aria-hidden />
-      <h1 className="relative z-10 font-display text-5xl font-bold tracking-wide text-white/90 md:text-6xl lg:text-7xl">
+      {/* Live hero title: Oswald 500 / 74px / white */}
+      <h1 className="relative z-10 font-display text-5xl font-medium tracking-wide text-white md:text-[74px] md:leading-none">
         News
       </h1>
       <div className="relative z-10 mt-4 inline-flex items-center gap-2 font-display text-2xl font-bold tracking-wide uppercase md:text-3xl">
@@ -77,7 +87,7 @@ export default function NewsPage() {
       <NewsHero />
       <Suspense
         fallback={
-          <p className="px-3 py-16 text-center text-sm text-muted md:px-4">
+          <p className="px-3 py-16 text-center text-sm text-[#182c52] md:px-4">
             Loading news…
           </p>
         }

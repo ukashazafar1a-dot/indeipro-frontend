@@ -3,18 +3,22 @@ import { founders } from "@/lib/content";
 
 export const metadata = { title: "About" };
 
+/** Live Elementor uses Helvetica weight 100 / #182C52 for approach body */
+const approachBody =
+  "mx-auto mt-8 max-w-[970px] space-y-8 text-center font-[Helvetica,Arial,sans-serif] text-[20px] leading-[34px] font-thin text-[#182c52] md:mt-10 md:space-y-[30px] md:text-[34px] md:leading-[57.8px]";
+
 export default function AboutPage() {
   return (
     <>
-      {/* OUR APPROACH — layout sampled against live indiepro.com/about */}
-      <section className="mx-auto max-w-[1100px] px-6 pb-[4.5rem] pt-16 text-center md:px-10 md:pb-24 md:pt-20">
+      <section className="mx-auto w-full px-5 pb-[4.5rem] pt-16 text-center sm:px-6 md:px-10 md:pb-24 md:pt-20">
         <SectionLabel>Our approach</SectionLabel>
 
-        <h1 className="mx-auto max-w-[1100px] font-display text-[2.15rem] leading-[1.15] font-bold text-navy sm:text-[2.5rem] md:text-[3.1rem] md:whitespace-nowrap lg:text-[3.4rem]">
+        {/* Live: Oswald 600 / #0E192D / 74px / ls 1.7px — one line on desktop */}
+        <h1 className="mx-auto font-display text-[37px] leading-none font-semibold tracking-[1.7px] text-[#0e192d] md:text-[74px] md:whitespace-nowrap">
           We elevate athletes beyond the game.
         </h1>
 
-        <div className="mx-auto mt-9 max-w-[560px] space-y-5 text-[18px] leading-[1.8] text-body md:mt-11 md:text-[19px] md:leading-[1.85]">
+        <div className={approachBody}>
           <p>
             Indie Pro represents a small number of athletes. On the field, off
             the field, and beyond the game itself.
@@ -23,17 +27,18 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* THE FOUNDERS — two equal columns, aligned with header edges */}
-      <section className="w-full px-6 pb-24 md:px-10 md:pb-28">
+      <section className="w-full px-5 pb-24 sm:px-6 md:px-10 md:pb-28">
         <SectionLabel align="left">The founders</SectionLabel>
 
         <div className="grid grid-cols-1 items-start gap-y-14 md:grid-cols-2 md:gap-x-12 lg:gap-x-16">
           {founders.map((person) => (
             <article key={person.name} className="min-w-0 text-left">
-              <h2 className="font-display text-[1.55rem] leading-none font-bold tracking-[0.02em] text-navy uppercase md:text-[1.85rem] lg:text-[2rem]">
+              {/* Live: Oswald 500 / pure black / 40px desktop */}
+              <h2 className="font-display text-[30px] leading-none font-medium text-black uppercase md:text-[40px]">
                 {person.name}
               </h2>
-              <p className="mt-6 text-[15.5px] leading-[1.85] text-body md:mt-7 md:text-[16.5px] md:leading-[1.9]">
+              {/* Live: Helvetica 400 / #182C52 / 19px */}
+              <p className="mt-5 font-[Helvetica,Arial,sans-serif] text-[18px] leading-[1.7] font-normal text-[#182c52] md:mt-6 md:text-[19px] md:leading-[30.6px]">
                 {person.bio}
               </p>
             </article>
