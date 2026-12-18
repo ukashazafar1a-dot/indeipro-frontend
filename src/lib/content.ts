@@ -48,29 +48,19 @@ export const facilityFeatures = [
   "Infield area",
 ] as const;
 
-/** Live IndiePro media (from indiepro.com WP uploads) */
+/** Site media hosted on this Next app (migrated off WordPress /wp-content) */
 export const images = {
-  logo: "https://indiepro.com/wp-content/uploads/2026/07/2-1-scaled-e1785237257153.png",
-  logoMark:
-    "https://indiepro.com/wp-content/uploads/2026/07/1-scaled.png",
-  newsHero:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  facilityHero:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  facility1:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  facility2:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  facility3:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  mattKing:
-    "https://indiepro.com/wp-content/uploads/2026/09/matt-king-animation.png",
-  johnGarcia:
-    "https://indiepro.com/wp-content/uploads/2026/09/Screen-Shot-2026-09-08-at-5.58.21-PM.png",
-  marketingHero:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
-  draftHero:
-    "https://indiepro.com/wp-content/uploads/2026/01/b75fe9de96804dc4da97dd166ff23e2e7edd9123-scaled.jpg",
+  logo: "/media/logo.png",
+  logoMark: "/media/logo-mark.png",
+  newsHero: "/media/news-hero.jpg",
+  facilityHero: "/media/news-hero.jpg",
+  facility1: "/media/facility.jpg",
+  facility2: "/media/facility.jpg",
+  facility3: "/media/facility.jpg",
+  mattKing: "/media/matt-king.png",
+  johnGarcia: "/media/john-garcia.png",
+  marketingHero: "/media/news-hero.jpg",
+  draftHero: "/media/news-hero.jpg",
   contactHero:
     "https://images.unsplash.com/photo-1459865264687-595d652de67e?auto=format&fit=crop&w=1600&q=80",
 } as const;

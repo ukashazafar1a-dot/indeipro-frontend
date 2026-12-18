@@ -6,8 +6,7 @@ import { getApiUrl, type NewsPost } from "@/lib/api";
 export const instant = false;
 
 /** Live single-post template uses this shared facility banner (not each post cover) */
-const POST_HERO =
-  "https://indiepro.com/wp-content/uploads/2026/01/b6ba0d9e796389f44f15dcce7ef5ef01388f6667-scaled.jpg";
+const POST_HERO = "/media/post-hero.jpg";
 
 async function getPost(slug: string) {
   try {
