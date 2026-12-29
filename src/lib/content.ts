@@ -1,14 +1,3 @@
-export const founders = [
-  {
-    name: "Joe Poletto",
-    bio: "Joe Poletto is a media executive whose work has brought him to the forefront of the television, Internet, music, and entertainment industries. In 2005, Poletto founded Indie Global, a media, advertising, and technology company. In 2019, he founded Asterlight, an independent production company focused on developing nonfiction and scripted projects. Poletto is also the Founder and Chairman of NorCal Oaks, a charitable organization dedicated to developing young baseball and softball players.",
-  },
-  {
-    name: "Brent Gillespie",
-    bio: "Brent Gillespie brings extensive industry knowledge and a player-first mentality to Indie Pro. As a former professional player, Gillespie possesses a deep understanding of the modern baseball landscape and specializes in player evaluation, college recruiting, transfer portal and NIL opportunities, and player development. Driven by a passion for the game and an unwavering commitment to the athletes he represents, Gillespie embodies Indie Pro’s guiding philosophy: “Protect The Player.”",
-  },
-] as const;
-
 export const teamCards = [
   {
     name: "Jonny Gomes",

@@ -1,5 +1,4 @@
 import { SectionLabel } from "@/components/ui/SectionLabel";
-import { founders } from "@/lib/content";
 
 export const metadata = { title: "About" };
 
@@ -24,25 +23,6 @@ export default function AboutPage() {
             the field, and beyond the game itself.
           </p>
           <p>Founded by the people who have lived the game, not just managed it.</p>
-        </div>
-      </section>
-
-      <section className="w-full px-5 pb-24 sm:px-6 md:px-10 md:pb-28">
-        <SectionLabel align="left">The founders</SectionLabel>
-
-        <div className="grid grid-cols-1 items-start gap-y-14 md:grid-cols-2 md:gap-x-12 lg:gap-x-16">
-          {founders.map((person) => (
-            <article key={person.name} className="min-w-0 text-left">
-              {/* Live: Oswald 500 / pure black / 40px desktop */}
-              <h2 className="font-display text-[30px] leading-none font-medium text-black uppercase md:text-[40px]">
-                {person.name}
-              </h2>
-              {/* Live: Helvetica 400 / #182C52 / 19px */}
-              <p className="mt-5 font-[Helvetica,Arial,sans-serif] text-[18px] leading-[1.7] font-normal text-[#182c52] md:mt-6 md:text-[19px] md:leading-[30.6px]">
-                {person.bio}
-              </p>
-            </article>
-          ))}
         </div>
       </section>
     </>
